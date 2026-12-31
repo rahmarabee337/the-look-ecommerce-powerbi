@@ -17,10 +17,10 @@ An end-to-end **Power BI** analytics project for **The Look E-Commerce** dataset
 * **Data Visualization:** Created three interactive, user-friendly dashboard pages equipped with dynamic slicers, KPI cards, and trend visuals for multi-dimensional exploration.
 
 ---
-
+🗂️ Data Model
 <img width="1351" height="1018" alt="image" src="https://github.com/user-attachments/assets/383e7f60-b192-42c6-b697-82c1a0e15c76" />
 
-![Data Model](data-model.png)
+
 
 ---
 
@@ -29,17 +29,21 @@ An end-to-end **Power BI** analytics project for **The Look E-Commerce** dataset
 ### 1. Executive & Sales Overview Dashboard
 Provides a high-level summary of overall business performance, tracking total revenue, profit, order volume, and revenue trends over time to highlight seasonal patterns and growth trajectories.
 
-![Dashboard 1](dashboard1.png)
+<img width="1704" height="969" alt="image" src="https://github.com/user-attachments/assets/dd0057ef-b708-4b33-9e93-3a69aba1f666" />
+
 
 ### 2. Products & Brand Performance Dashboard
+
 Breaks down sales and profitability across product categories, departments, and brands to identify top-performing items and uncover underperforming segments.
 
-![Dashboard 2](dashboard2.png)
+<img width="1706" height="971" alt="image" src="https://github.com/user-attachments/assets/729b5c9b-ba28-4ce1-9524-096b98d778f9" />
+
 
 ### 3. Customers & Operations Dashboard
 Analyzes customer demographics, geographic distribution, acquisition channels, and order status rates (Completed, Returned, Cancelled) to optimize operational efficiency and retention strategies.
 
-![Dashboard 3](dashboard3.png)
+<img width="1708" height="971" alt="image" src="https://github.com/user-attachments/assets/8ebb816f-8174-42a8-9a64-c4b297f266a9" />
+
 
 ---
 

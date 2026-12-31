@@ -54,11 +54,13 @@ Analyzes customer demographics, geographic distribution, acquisition channels, a
 * **Operational Efficiency:** Tracked order fulfillment, cancellation, and return rates to highlight areas where operational workflows and product quality can be improved.
 
 ---
+## 📁 Full Project Files
+* **Project Presentation & Files (Google Drive):** [View on Google Drive](https://drive.google.com/file/d/1cfh53iBp0KhzLFp4cfyDDGtPiWO8nUEY/view?usp=sharing)
 
 ## 🚀 How to Use This Project
-1. Download the `.pbix` file from this repository.
-2. Open it using **Power BI Desktop**.
-3. Explore the interactive visuals, slicers, and KPIs across the three report pages.
+1. Access the project files and presentation via [Google Drive](https://drive.google.com/file/d/1cfh53iBp0KhzLFp4cfyDDGtPiWO8nUEY/view?usp=sharing) or download the `.pbix` file from this repository[cite: 1].
+2. Open the `.pbix` file using **Power BI Desktop**.
+3. Explore the interactive visuals, slicers, and KPIs across the three report pages[cite: 1].
 
 ---
 

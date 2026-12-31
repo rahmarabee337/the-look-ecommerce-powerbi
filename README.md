@@ -18,7 +18,8 @@ An end-to-end **Power BI** analytics project for **The Look E-Commerce** dataset
 
 ---
 
-## 🗂️ Data Model
+<img width="1351" height="1018" alt="image" src="https://github.com/user-attachments/assets/383e7f60-b192-42c6-b697-82c1a0e15c76" />
+
 ![Data Model](data-model.png)
 
 ---
